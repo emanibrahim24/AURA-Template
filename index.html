@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>AURA</title>
+</head>
+<body>
+    <!-- start header section  -->
+<section>
+    <header id="header" class=" d-flex justify-content-center align-items-center">
+        <div class="container ">
+            <div class="header-content text-center animate-down justify-content-center align-items-center">
+                <h1>A U R A</h1>
+                <p>Luxury scents that define your presence</p>
+            </div>
+        </div>
+    </header>
+</section>
+    <!-- end header section  -->
+    <!-- start filter section  -->
+     <section>
+        <div class="container">
+            <ul class="nav d-flex justify-content-center ">
+  <li class="nav-item">
+    <a class="nav-link active item-nav" data-bs-toggle="tab" aria-current="page" href="#all">ALL</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link item-nav" data-bs-toggle="tab" href="#floral">Floral</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link item-nav" data-bs-toggle="tab" href="#sweet">Sweet</a>
+  </li>
+ <li class="nav-item">
+    <a class="nav-link item-nav"  data-bs-toggle="tab" href="#woody">Woody</a>
+  </li>
+</ul>
+    <div class="tab-content">
+          <!-- all -->
+            <div class="tab-pane fade show active" id="all">
+    <div class="row g-3 my-5">
+
+        <!-- 1 floral-->
+        <div class="col-md-4 col-sm-6 position-relative">
+            <div class="card perfume-card text-center" 
+                 style="width: 18rem; cursor:pointer;"
+                 >
+                 
+                <div class="img-wrapper">
+                    <img src="CSS/Imgs/2.jfif" class="card-img-top" alt="floral">
+                    <button class="price-btn">1200 EGP</button>
+                    <span class="fav-icon-container">
+                        <i class="fa-regular fa-heart fav-icon"></i>
+                    </span>
+                    <h4 class="perfume-name mt-2">Rose Elixir</h4>
+                    <p class="perfume-type">Floral</p>
+                    <div class="overlay"></div>
+                </div>
+                
+                <div class="card-body">
+                    <button class="card-btn" data-bs-toggle="modal" data-bs-target="#modal11">Explore Scent</button>
+                </div>
+
+            </div>
+        </div>
+        <!-- 2 sweet -->
+        <div class="col-md-4 col-sm-6 position-relative">
+            <div class="card perfume-card text-center" 
+                 style="width: 18rem; cursor:pointer;"
+                 >
+                 
+                <div class="img-wrapper">
+                    <img src="CSS/Imgs/3.jfif" class="card-img-top" alt="floral">
+                    <button class="price-btn">950 EGP</button>
+                    <span class="fav-icon-container">
+                        <i class="fa-regular fa-heart fav-icon"></i>
+                    </span>
+                    <h4 class="perfume-name mt-2">Vanilla Noir</h4>
+                    <p class="perfume-type">Sweet</p>
+                    <div class="overlay"></div>
+                </div>
+                
+                <div class="card-body">
+                    <button class="card-btn" data-bs-toggle="modal" data-bs-target="#modal12">Explore Scent</button>
+                </div>
+
+            </div>
+        </div>
+        <!-- 3 woody -->
+        <div class="col-md-4 col-sm-6 position-relative">
+            <div class="card perfume-card text-center" 
+                 style="width: 18rem; cursor:pointer;"
+                 >
+                 
+                <div class="img-wrapper">
+                    <img src="CSS/Imgs/4.jfif" class="card-img-top" alt="floral">
+                    <button class="price-btn">1800 EGP</button>
+                    <span class="fav-icon-container">
+                        <i class="fa-regular fa-heart fav-icon"></i>
+                    </span>
+                    <h4 class="perfume-name mt-2">Oud Royale</h4>
+                    <p class="perfume-type">Woody</p>
+                    <div class="overlay"></div>
+                </div>
+                
+                <div class="card-body">
+                    <button class="card-btn" data-bs-toggle="modal" data-bs-target="#modal13">Explore Scent</button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- modal 11-->
+    <div class="modal fade" id="modal11" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+
+            
+            <div class="modal-body modal-content justify-content-center align-items-center">
+                <button type="button" class="btn-close position-absolute top-0 end-0 m-2 p-2"
+                style="transform:scale(0.7);" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <h6>Rose Elixir</h6>
+                    <p>Type: Floral</p>
+                    <p>Intensity: Medium</p>
+                    <p>Price: 1200 EGP</p>
+            </div>
+        </div>
+    </div>
+    <!-- modal12 -->
+    <div class="modal fade" id="modal12" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+
+            
+            <div class="modal-body modal-content justify-content-center align-items-center">
+                <button type="button" class="btn-close position-absolute top-0 end-0 m-2 p-2"
+                style="transform:scale(0.7);" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <h6>Vanilla Noir</h6>
+                    <p>Type: Sweet</p>
+                    <p>Intensity: Medium</p>
+                    <p>Price: 950 EGP</p>
+            </div>
+        </div>
+    </div>
+    <!-- modal13 -->
+    <div class="modal fade" id="modal13" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+
+            
+            <div class="modal-body modal-content justify-content-center align-items-center">
+                <button type="button" class="btn-close position-absolute top-0 end-0 m-2 p-2"
+                style="transform:scale(0.7);" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <h6>Oud Royale</h6>
+                    <p>Type: Woody</p>
+                    <p>Intensity: High</p>
+                    <p>Price: 1800 EGP</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <!-- floral -->
+         <div class="tab-pane fade" id="floral">
+    <div class="row g-3 my-5">
+
+        <!-- 1 floral-->
+        <div class="col-md-4 col-sm-6 position-relative">
+            <div class="card perfume-card text-center" 
+                 style="width: 18rem; cursor:pointer;"
+                 >
+                 
+                <div class="img-wrapper">
+                    <img src="CSS/Imgs/2.jfif" class="card-img-top" alt="floral">
+                    <button class="price-btn">1200 EGP</button>
+                    <span class="fav-icon-container">
+                        <i class="fa-regular fa-heart fav-icon"></i>
+                    </span>
+                    <h4 class="perfume-name mt-2">Rose Elixir</h4>
+                    <p class="perfume-type">Floral</p>
+                    <div class="overlay"></div>
+                </div>
+                
+                <div class="card-body">
+                    <button class="card-btn" data-bs-toggle="modal" data-bs-target="#modal21">Explore Scent</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- modal 21-->
+    <div class="modal fade" id="modal21" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+
+            
+            <div class="modal-body modal-content justify-content-center align-items-center">
+                <button type="button" class="btn-close position-absolute top-0 end-0 m-2 p-2"
+                style="transform:scale(0.7);" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <h6>Rose Elixir</h6>
+                    <p>Type: Floral</p>
+                    <p>Intensity: Medium</p>
+                    <p>Price: 1200 EGP</p>
+            </div>
+        </div>
+    </div>
+</div>
+        <!-- sweet -->
+        <div class="tab-pane fade" id="sweet">
+    <div class="row g-3 my-5">
+
+        <!-- 2 sweet-->
+         <div class="col-md-4 col-sm-6 position-relative">
+            <div class="card perfume-card text-center" 
+                 style="width: 18rem; cursor:pointer;"
+                 >
+                 
+                <div class="img-wrapper">
+                    <img src="CSS/Imgs/3.jfif" class="card-img-top" alt="floral">
+                    <button class="price-btn">950 EGP</button>
+                    <span class="fav-icon-container">
+                        <i class="fa-regular fa-heart fav-icon"></i>
+                    </span>
+                    <h4 class="perfume-name mt-2">Vanilla Noir</h4>
+                    <p class="perfume-type">Sweet</p>
+                    <div class="overlay"></div>
+                </div>
+                
+                <div class="card-body">
+                    <button class="card-btn" data-bs-toggle="modal" data-bs-target="#modal22">Explore Scent</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- modal 22-->
+   <div class="modal fade" id="modal22" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+
+            
+            <div class="modal-body modal-content justify-content-center align-items-center">
+                <button type="button" class="btn-close position-absolute top-0 end-0 m-2 p-2"
+                style="transform:scale(0.7);" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <h6>Vanilla Noir</h6>
+                    <p>Type: Sweet</p>
+                    <p>Intensity: Medium</p>
+                    <p>Price: 950 EGP</p>
+            </div>
+        </div>
+    </div>
+</div>
+        <!-- woody -->
+          <div class="tab-pane fade" id="woody">
+    <div class="row g-3 my-5">
+
+        <!-- 3 woody-->
+        <div class="col-md-4 col-sm-6 position-relative">
+            <div class="card perfume-card text-center" 
+                 style="width: 18rem; cursor:pointer;"
+                 >
+                 
+                <div class="img-wrapper">
+                    <img src="CSS/Imgs/4.jfif" class="card-img-top" alt="floral">
+                    <button class="price-btn">1800 EGP</button>
+                    <span class="fav-icon-container">
+                        <i class="fa-regular fa-heart fav-icon"></i>
+                    </span>
+                    <h4 class="perfume-name mt-2">Oud Royale</h4>
+                    <p class="perfume-type">Woody</p>
+                    <div class="overlay"></div>
+                </div>
+                
+                <div class="card-body">
+                    <button class="card-btn" data-bs-toggle="modal" data-bs-target="#modal31">Explore Scent</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- modal 13-->
+    <div class="modal fade" id="modal31" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+
+            
+            <div class="modal-body modal-content justify-content-center align-items-center">
+                <button type="button" class="btn-close position-absolute top-0 end-0 m-2 p-2"
+                style="transform:scale(0.7);" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <h6>Oud Royale</h6>
+                    <p>Type: Woody</p>
+                    <p>Intensity: High</p>
+                    <p>Price: 1800 EGP</p>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+     </section>
+    <!-- end filter section  -->
+
+    
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/main.js"></script>
+</body>
+</html>
